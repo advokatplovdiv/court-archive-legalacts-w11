@@ -5,9 +5,9 @@
  "n": 1,
  "misses": 0,
  "done_tasks": [],
- "blocked_runs": 1,
+ "blocked_runs": 0,
  "disc": 0,
- "cycle_reqs": 0,
+ "cycle_reqs": 611,
  "pause_until": 0,
  "gapq": [
   [
@@ -44,9 +44,9 @@
     "acts": 19
    },
    "2015": {
-    "probed": 31,
-    "found_cases": 0,
-    "acts": 0
+    "probed": 233,
+    "found_cases": 2,
+    "acts": 2
    }
   }
  },
@@ -2188,5 +2188,5 @@
    1491
   ]
  ],
- "gi": 31
+ "gi": 233
 }
