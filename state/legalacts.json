@@ -7,9 +7,14 @@
  "done_tasks": [],
  "blocked_runs": 0,
  "disc": 0,
- "cycle_reqs": 113,
+ "cycle_reqs": 337,
  "pause_until": 0,
- "gapq": [],
+ "gapq": [
+  [
+   0,
+   2015
+  ]
+ ],
  "gapv": 1,
  "gapstats": {
   "os_veliko_tarnovo": {
@@ -44,5 +49,16 @@
     "acts": 7
    }
   }
- }
+ },
+ "vlist": [
+  [
+   2020,
+   "01"
+  ],
+  [
+   2015,
+   "09"
+  ]
+ ],
+ "vi": 2
 }
