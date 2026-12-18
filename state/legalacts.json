@@ -2,14 +2,14 @@
  "task": 1,
  "year_i": 5,
  "kind_i": 0,
- "n": 181,
- "misses": 1,
+ "n": 356,
+ "misses": 0,
  "done_tasks": [
   "os_veliko_tarnovo"
  ],
  "blocked_runs": 0,
  "disc": 1,
- "cycle_reqs": 475,
+ "cycle_reqs": 1126,
  "pause_until": 0,
  "gapq": [],
  "gapv": 1,
