@@ -13,12 +13,7 @@
  "disc": 0,
  "cycle_reqs": 1253,
  "pause_until": 0,
- "gapq": [
-  [
-   3,
-   2020
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
  "gapstats": {
   "os_veliko_tarnovo": {
@@ -112,6 +107,13 @@
     "acts": 0
    },
    "2015": {
+    "probed": 0,
+    "found_cases": 0,
+    "acts": 0
+   }
+  },
+  "adms_vratsa": {
+   "2020": {
     "probed": 0,
     "found_cases": 0,
     "acts": 0
