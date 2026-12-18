@@ -1,15 +1,16 @@
 {
- "task": 1,
- "year_i": 6,
+ "task": 2,
+ "year_i": 0,
  "kind_i": 0,
- "n": 1,
- "misses": 0,
+ "n": 356,
+ "misses": 6,
  "done_tasks": [
-  "os_veliko_tarnovo"
+  "os_veliko_tarnovo",
+  "adms_ruse"
  ],
  "blocked_runs": 0,
- "disc": 0,
- "cycle_reqs": 347,
+ "disc": 1,
+ "cycle_reqs": 989,
  "pause_until": 0,
  "gapq": [],
  "gapv": 1,
