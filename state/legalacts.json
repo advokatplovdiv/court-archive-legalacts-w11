@@ -1,13 +1,14 @@
 {
- "task": 3,
- "year_i": 6,
+ "task": 4,
+ "year_i": 0,
  "kind_i": 0,
  "n": 1,
  "misses": 0,
  "done_tasks": [
   "os_veliko_tarnovo",
   "adms_ruse",
-  "adms_shumen"
+  "adms_shumen",
+  "adms_vratsa"
  ],
  "blocked_runs": 0,
  "disc": 0,
