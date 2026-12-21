@@ -14,12 +14,7 @@
  "disc": 0,
  "cycle_reqs": 1113,
  "pause_until": 0,
- "gapq": [
-  [
-   4,
-   2014
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
  "gapstats": {
   "os_veliko_tarnovo": {
@@ -145,6 +140,13 @@
     "acts": 0
    },
    "2015": {
+    "probed": 0,
+    "found_cases": 0,
+    "acts": 0
+   }
+  },
+  "as_varna": {
+   "2014": {
     "probed": 0,
     "found_cases": 0,
     "acts": 0
