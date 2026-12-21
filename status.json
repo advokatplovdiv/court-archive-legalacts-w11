@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w11",
- "updated": "2026-12-21 17:49 UTC",
+ "updated": "2026-12-21 20:00 UTC",
  "tasks": [
   {
    "court": "os_veliko_tarnovo",
@@ -41,6 +41,86 @@
    "at": "",
    "decisions": 2843,
    "other": 1501
+  },
+  {
+   "court": "as_varna",
+   "label": "АС Варна",
+   "phase": 2,
+   "years": "2014-2010",
+   "state": "върви",
+   "at": "2014 вид 05 № 360",
+   "decisions": 116,
+   "other": 194
+  },
+  {
+   "court": "os_burgas",
+   "label": "ОС Бургас",
+   "phase": 2,
+   "years": "2014-2010",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "os_stara_zagora",
+   "label": "ОС Стара Загора",
+   "phase": 2,
+   "years": "2014-2010",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "os_pernik",
+   "label": "ОС Перник",
+   "phase": 2,
+   "years": "2014-2010",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "os_smolyan",
+   "label": "ОС Смолян",
+   "phase": 2,
+   "years": "2014-2010",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "adms_blagoevgrad",
+   "label": "АдмС Благоевград",
+   "phase": 2,
+   "years": "2014-2010",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "adms_haskovo",
+   "label": "АдмС Хасково",
+   "phase": 2,
+   "years": "2014-2010",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "adms_veliko_tarnovo",
+   "label": "АдмС Велико Търново",
+   "phase": 2,
+   "years": "2014-2010",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
   }
  ]
 }
