@@ -13,7 +13,7 @@
  ],
  "blocked_runs": 0,
  "disc": 0,
- "cycle_reqs": 863,
+ "cycle_reqs": 1388,
  "pause_until": 0,
  "gapq": [
   [
@@ -180,9 +180,9 @@
   },
   "os_burgas": {
    "2014": {
-    "probed": 173,
-    "found_cases": 17,
-    "acts": 18
+    "probed": 345,
+    "found_cases": 49,
+    "acts": 50
    }
   }
  },
@@ -1868,5 +1868,5 @@
    618
   ]
  ],
- "gi": 173
+ "gi": 345
 }
