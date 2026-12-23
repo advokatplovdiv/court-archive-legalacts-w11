@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w11",
- "updated": "2026-12-23 15:02 UTC",
+ "updated": "2026-12-23 15:22 UTC",
  "tasks": [
   {
    "court": "os_veliko_tarnovo",
@@ -58,9 +58,9 @@
    "phase": 2,
    "years": "2014-2010",
    "state": "върви",
-   "at": "2012 вид 09 № 333",
-   "decisions": 4417,
-   "other": 3181
+   "at": "2012 вид 09 № 403",
+   "decisions": 4447,
+   "other": 3204
   },
   {
    "court": "os_stara_zagora",
