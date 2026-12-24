@@ -11,9 +11,9 @@
   "adms_vratsa",
   "as_varna"
  ],
- "blocked_runs": 1,
+ "blocked_runs": 0,
  "disc": 0,
- "cycle_reqs": 0,
+ "cycle_reqs": 471,
  "pause_until": 0,
  "gapq": [
   [
@@ -195,9 +195,9 @@
     "acts": 104
    },
    "2011": {
-    "probed": 276,
-    "found_cases": 8,
-    "acts": 8
+    "probed": 429,
+    "found_cases": 22,
+    "acts": 23
    }
   }
  },
@@ -2771,5 +2771,5 @@
    594
   ]
  ],
- "gi": 276
+ "gi": 429
 }
