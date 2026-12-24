@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w11",
- "updated": "2026-12-24 19:47 UTC",
+ "updated": "2026-12-24 20:08 UTC",
  "tasks": [
   {
    "court": "os_veliko_tarnovo",
@@ -57,7 +57,7 @@
    "label": "ОС Бургас",
    "phase": 2,
    "years": "2014-2010",
-   "state": "върви",
+   "state": "готово",
    "at": "",
    "decisions": 7093,
    "other": 4713
@@ -67,10 +67,10 @@
    "label": "ОС Стара Загора",
    "phase": 2,
    "years": "2014-2010",
-   "state": "чака",
-   "at": "",
-   "decisions": 0,
-   "other": 0
+   "state": "върви",
+   "at": "2014 вид 05 № 1110",
+   "decisions": 49,
+   "other": 11
   },
   {
    "court": "os_pernik",
