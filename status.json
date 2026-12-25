@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w11",
- "updated": "2026-12-24 23:52 UTC",
+ "updated": "2026-12-25 00:08 UTC",
  "tasks": [
   {
    "court": "os_veliko_tarnovo",
@@ -69,8 +69,8 @@
    "years": "2014-2010",
    "state": "върви",
    "at": "2013 вид 05 № 1",
-   "decisions": 532,
-   "other": 188
+   "decisions": 539,
+   "other": 190
   },
   {
    "court": "os_pernik",
