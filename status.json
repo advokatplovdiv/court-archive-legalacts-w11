@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w11",
- "updated": "2026-12-26 13:13 UTC",
+ "updated": "2026-12-26 13:43 UTC",
  "tasks": [
   {
    "court": "os_veliko_tarnovo",
@@ -78,9 +78,9 @@
    "phase": 2,
    "years": "2014-2010",
    "state": "върви",
-   "at": "2013 вид 05 № 791",
-   "decisions": 845,
-   "other": 712
+   "at": "2013 вид 05 № 985",
+   "decisions": 973,
+   "other": 752
   },
   {
    "court": "os_smolyan",
