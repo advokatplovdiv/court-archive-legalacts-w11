@@ -1,20 +1,21 @@
 {
- "task": 6,
- "year_i": 5,
+ "task": 7,
+ "year_i": 0,
  "kind_i": 0,
- "n": 1,
- "misses": 0,
+ "n": 309,
+ "misses": 1,
  "done_tasks": [
   "os_veliko_tarnovo",
   "adms_ruse",
   "adms_shumen",
   "adms_vratsa",
   "as_varna",
-  "os_burgas"
+  "os_burgas",
+  "os_stara_zagora"
  ],
  "blocked_runs": 0,
- "disc": 0,
- "cycle_reqs": 57,
+ "disc": 1,
+ "cycle_reqs": 820,
  "pause_until": 0,
  "gapq": [],
  "gapv": 1,
@@ -228,12 +229,5 @@
     "acts": 63
    }
   }
- },
- "vlist": [
-  [
-   2012,
-   "01"
-  ]
- ],
- "vi": 1
+ }
 }
