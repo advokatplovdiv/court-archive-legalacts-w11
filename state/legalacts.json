@@ -15,8 +15,8 @@
  ],
  "blocked_runs": 0,
  "disc": 0,
- "cycle_reqs": 1400,
- "pause_until": 1798275745.333746,
+ "cycle_reqs": 653,
+ "pause_until": 0,
  "gapq": [
   [
    7,
@@ -236,7 +236,7 @@
   },
   "os_pernik": {
    "2014": {
-    "probed": 290,
+    "probed": 507,
     "found_cases": 0,
     "acts": 0
    }
@@ -4360,5 +4360,5 @@
    996
   ]
  ],
- "gi": 290
+ "gi": 507
 }
