@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w11",
- "updated": "2026-12-28 01:58 UTC",
+ "updated": "2026-12-28 01:59 UTC",
  "tasks": [
   {
    "court": "os_veliko_tarnovo",
@@ -78,7 +78,7 @@
    "phase": 2,
    "years": "2014-2010",
    "state": "върви",
-   "at": "2010 вид 09 № 524",
+   "at": "2010 вид 09 № 532",
    "decisions": 2599,
    "other": 2224
   },
