@@ -16,14 +16,9 @@
  ],
  "blocked_runs": 0,
  "disc": 0,
- "cycle_reqs": 112,
+ "cycle_reqs": 157,
  "pause_until": 0,
- "gapq": [
-  [
-   8,
-   2014
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
  "gapstats": {
   "os_veliko_tarnovo": {
@@ -260,6 +255,13 @@
     "probed": 1038,
     "found_cases": 10,
     "acts": 10
+   }
+  },
+  "os_smolyan": {
+   "2014": {
+    "probed": 15,
+    "found_cases": 0,
+    "acts": 0
    }
   }
  }
