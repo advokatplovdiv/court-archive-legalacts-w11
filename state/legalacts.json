@@ -16,14 +16,9 @@
  ],
  "blocked_runs": 0,
  "disc": 0,
- "cycle_reqs": 1153,
+ "cycle_reqs": 1174,
  "pause_until": 0,
- "gapq": [
-  [
-   8,
-   2012
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
  "gapstats": {
   "os_veliko_tarnovo": {
@@ -270,6 +265,11 @@
    },
    "2013": {
     "probed": 3,
+    "found_cases": 0,
+    "acts": 0
+   },
+   "2012": {
+    "probed": 7,
     "found_cases": 0,
     "acts": 0
    }
