@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w11",
- "updated": "2026-12-28 07:18 UTC",
+ "updated": "2026-12-28 07:48 UTC",
  "tasks": [
   {
    "court": "os_veliko_tarnovo",
@@ -77,7 +77,7 @@
    "label": "ОС Перник",
    "phase": 2,
    "years": "2014-2010",
-   "state": "върви",
+   "state": "готово",
    "at": "",
    "decisions": 2636,
    "other": 2238
@@ -87,10 +87,10 @@
    "label": "ОС Смолян",
    "phase": 2,
    "years": "2014-2010",
-   "state": "чака",
-   "at": "",
-   "decisions": 0,
-   "other": 0
+   "state": "върви",
+   "at": "2014 вид 05 № 142",
+   "decisions": 80,
+   "other": 55
   },
   {
    "court": "adms_blagoevgrad",
