@@ -1,8 +1,8 @@
 {
- "task": 8,
- "year_i": 5,
+ "task": 9,
+ "year_i": 0,
  "kind_i": 0,
- "n": 1,
+ "n": 86,
  "misses": 0,
  "done_tasks": [
   "os_veliko_tarnovo",
@@ -12,11 +12,12 @@
   "as_varna",
   "os_burgas",
   "os_stara_zagora",
-  "os_pernik"
+  "os_pernik",
+  "os_smolyan"
  ],
  "blocked_runs": 0,
- "disc": 0,
- "cycle_reqs": 262,
+ "disc": 1,
+ "cycle_reqs": 871,
  "pause_until": 0,
  "gapq": [],
  "gapv": 1,
@@ -284,28 +285,5 @@
     "acts": 7
    }
   }
- },
- "vlist": [
-  [
-   2014,
-   "09"
-  ],
-  [
-   2013,
-   "09"
-  ],
-  [
-   2012,
-   "09"
-  ],
-  [
-   2011,
-   "09"
-  ],
-  [
-   2010,
-   "09"
-  ]
- ],
- "vi": 5
+ }
 }
