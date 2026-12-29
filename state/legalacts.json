@@ -19,12 +19,7 @@
  "disc": 0,
  "cycle_reqs": 446,
  "pause_until": 0,
- "gapq": [
-  [
-   9,
-   2014
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
  "gapstats": {
   "os_veliko_tarnovo": {
@@ -288,6 +283,13 @@
     "probed": 44,
     "found_cases": 6,
     "acts": 7
+   }
+  },
+  "adms_blagoevgrad": {
+   "2014": {
+    "probed": 0,
+    "found_cases": 0,
+    "acts": 0
    }
   }
  }
