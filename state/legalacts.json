@@ -16,7 +16,7 @@
  ],
  "blocked_runs": 0,
  "disc": 0,
- "cycle_reqs": 93,
+ "cycle_reqs": 262,
  "pause_until": 0,
  "gapq": [],
  "gapv": 1,
@@ -279,7 +279,7 @@
     "acts": 0
    },
    "2010": {
-    "probed": 25,
+    "probed": 44,
     "found_cases": 6,
     "acts": 7
    }
@@ -307,5 +307,5 @@
    "09"
   ]
  ],
- "vi": 4
+ "vi": 5
 }
