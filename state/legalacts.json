@@ -2,7 +2,7 @@
  "task": 10,
  "year_i": 0,
  "kind_i": 0,
- "n": 215,
+ "n": 362,
  "misses": 0,
  "done_tasks": [
   "os_veliko_tarnovo",
@@ -18,7 +18,7 @@
  ],
  "blocked_runs": 0,
  "disc": 1,
- "cycle_reqs": 558,
+ "cycle_reqs": 1181,
  "pause_until": 0,
  "gapq": [],
  "gapv": 1,
