@@ -20,12 +20,7 @@
  "disc": 0,
  "cycle_reqs": 729,
  "pause_until": 0,
- "gapq": [
-  [
-   10,
-   2013
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
  "gapstats": {
   "os_veliko_tarnovo": {
@@ -320,6 +315,11 @@
   },
   "adms_haskovo": {
    "2014": {
+    "probed": 0,
+    "found_cases": 0,
+    "acts": 0
+   },
+   "2013": {
     "probed": 0,
     "found_cases": 0,
     "acts": 0
