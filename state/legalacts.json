@@ -2,7 +2,7 @@
  "task": 10,
  "year_i": 3,
  "kind_i": 0,
- "n": 1,
+ "n": 206,
  "misses": 0,
  "done_tasks": [
   "os_veliko_tarnovo",
@@ -17,9 +17,9 @@
   "adms_blagoevgrad"
  ],
  "blocked_runs": 0,
- "disc": 0,
- "cycle_reqs": 909,
- "pause_until": 0,
+ "disc": 1,
+ "cycle_reqs": 1400,
+ "pause_until": 1798671346.9977863,
  "gapq": [],
  "gapv": 1,
  "gapstats": {
