@@ -2,8 +2,8 @@
  "task": 10,
  "year_i": 4,
  "kind_i": 0,
- "n": 633,
- "misses": 30,
+ "n": 873,
+ "misses": 14,
  "done_tasks": [
   "os_veliko_tarnovo",
   "adms_ruse",
@@ -16,9 +16,9 @@
   "os_smolyan",
   "adms_blagoevgrad"
  ],
- "blocked_runs": 1,
+ "blocked_runs": 0,
  "disc": 1,
- "cycle_reqs": 0,
+ "cycle_reqs": 523,
  "pause_until": 0,
  "gapq": [],
  "gapv": 1,
