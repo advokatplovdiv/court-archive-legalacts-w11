@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w11",
- "updated": "2026-12-31 04:27 UTC",
+ "updated": "2026-12-31 04:43 UTC",
  "tasks": [
   {
    "court": "os_veliko_tarnovo",
@@ -107,7 +107,7 @@
    "label": "АдмС Хасково",
    "phase": 2,
    "years": "2014-2010",
-   "state": "върви",
+   "state": "готово",
    "at": "",
    "decisions": 1650,
    "other": 1054
@@ -117,10 +117,10 @@
    "label": "АдмС Велико Търново",
    "phase": 2,
    "years": "2014-2010",
-   "state": "чака",
-   "at": "",
-   "decisions": 0,
-   "other": 0
+   "state": "върви",
+   "at": "2014 вид 07 № 91",
+   "decisions": 44,
+   "other": 25
   }
  ]
 }
