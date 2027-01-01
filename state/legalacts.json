@@ -21,12 +21,7 @@
  "disc": 0,
  "cycle_reqs": 612,
  "pause_until": 0,
- "gapq": [
-  [
-   11,
-   2010
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
  "gapstats": {
   "os_veliko_tarnovo": {
