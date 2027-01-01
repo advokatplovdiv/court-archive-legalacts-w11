@@ -1,6 +1,6 @@
 {
- "task": 11,
- "year_i": 5,
+ "task": 12,
+ "year_i": 0,
  "kind_i": 0,
  "n": 1,
  "misses": 0,
@@ -15,7 +15,8 @@
   "os_pernik",
   "os_smolyan",
   "adms_blagoevgrad",
-  "adms_haskovo"
+  "adms_haskovo",
+  "adms_veliko_tarnovo"
  ],
  "blocked_runs": 0,
  "disc": 0,
@@ -369,15 +370,5 @@
    }
   }
  },
- "vlist": [
-  [
-   2011,
-   "06"
-  ],
-  [
-   2010,
-   "06"
-  ]
- ],
- "vi": 2
+ "empty_run": 0
 }
