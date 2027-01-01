@@ -19,9 +19,14 @@
  ],
  "blocked_runs": 0,
  "disc": 0,
- "cycle_reqs": 388,
+ "cycle_reqs": 612,
  "pause_until": 0,
- "gapq": [],
+ "gapq": [
+  [
+   11,
+   2010
+  ]
+ ],
  "gapv": 1,
  "gapstats": {
   "os_veliko_tarnovo": {
@@ -368,5 +373,16 @@
     "acts": 0
    }
   }
- }
+ },
+ "vlist": [
+  [
+   2011,
+   "06"
+  ],
+  [
+   2010,
+   "06"
+  ]
+ ],
+ "vi": 2
 }
